@@ -255,7 +255,7 @@ Found a bug or have a suggestion? Please open an issue on [GitHub Issues](https:
 
 ## License
 
-This project is licensed under the **GPL-3.0 License** - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the **GPL-3.0 License** - see the [LICENSE](License) file for details.
 
 ## Star History
 
