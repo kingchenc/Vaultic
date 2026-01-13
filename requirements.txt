@@ -1,0 +1,11 @@
+# Runtime dependencies
+cryptography
+pyotp
+qrcode
+pillow
+
+# Drag & Drop (works in Python, not in .exe)
+tkinterdnd2
+
+# Build only
+pyinstaller
